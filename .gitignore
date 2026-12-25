@@ -1,0 +1,15 @@
+# Never commit these — reinstalled fresh on each server
+.venv/
+piper_models/
+
+# Secrets
+.env
+.env.save
+google_credentials.json
+google_token.json
+callingagent_credentials.json
+voice_sample.wav
+
+# Python
+__pycache__/
+*.pyc

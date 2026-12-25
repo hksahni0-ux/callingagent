@@ -1,0 +1,35 @@
+# Core
+python-dotenv>=1.0.0
+requests>=2.31.0
+pytz>=2024.1
+scipy>=1.12.0
+numpy>=1.26.0
+
+# Google Sheets
+gspread>=6.0.0
+google-auth>=2.27.0
+google-auth-oauthlib>=1.2.0
+
+# SIP client
+pyVoIP>=1.6.4
+
+# Speech-to-text (same on test + production)
+faster-whisper>=1.0.0
+
+# ── Testing (Oracle free tier) ────────────────────────────────────────────────
+# LLM via Groq API — no local model needed
+groq>=0.9.0
+
+# TTS via Piper — instant CPU synthesis, ~60 MB voice model
+piper-tts>=1.2.0
+
+# ── Production (Manchester server) ───────────────────────────────────────────
+# LLM via Ollama (install separately: curl -fsSL https://ollama.com/install.sh | sh)
+ollama>=0.1.8
+
+# TTS via F5-TTS — voice clone from 10s sample, natural output
+# Install PyTorch separately: pip install torch torchaudio
+f5-tts>=0.3.5
+
+# Optional: local speaker playback for --test-voice
+sounddevice>=0.4.6
